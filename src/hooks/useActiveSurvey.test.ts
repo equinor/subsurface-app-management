@@ -70,18 +70,21 @@ test('sorts questions by order', async () => {
         type: 'Text' as never,
         order: 3,
         questionText: 'Third',
+        isOptional: false,
       },
       {
         questionId: { value: faker.string.uuid() },
         type: 'Text' as never,
         order: 1,
         questionText: 'First',
+        isOptional: false,
       },
       {
         questionId: { value: faker.string.uuid() },
         type: 'Text' as never,
         order: 2,
         questionText: 'Second',
+        isOptional: false,
       },
     ],
   });
@@ -104,6 +107,7 @@ test('sorts options within each question by order', async () => {
         type: 'MultipleChoice' as never,
         order: 1,
         questionText: 'Pick one',
+        isOptional: false,
         multipleChoiceVm: {
           maxSelectableOptions: 1,
           options: [
@@ -137,6 +141,7 @@ test('handles questions without options gracefully', async () => {
         type: 'Text' as never,
         order: 1,
         questionText: 'Open ended',
+        isOptional: false,
         multipleChoiceVm: {
           maxSelectableOptions: 1,
           options: [],
