@@ -17,5 +17,9 @@ export type QuestionVm = {
   linearScaleVm?: LinearScaleVm;
   multipleChoiceVm?: MultipleChoiceVm;
   order: number;
+  /**
+   * Whether the respondent may skip the question.
+   */
+  isOptional: boolean;
   answer?: AnswerVm;
 };
